@@ -37,4 +37,6 @@ class Bureaucrat {
         int         _grade;
 };
 
+std::ostream &operator<<(std::ostream &out, const Bureaucrat &b);
+
 #endif

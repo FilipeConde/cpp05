@@ -31,6 +31,8 @@ int main(){
               << b.getGrade()
               << std::endl;
 
+    std::cout << b << std::endl;
+
     b.setGrade(0);
   } catch (const std::exception &e){
     std::cout << e.what() << std::endl;
