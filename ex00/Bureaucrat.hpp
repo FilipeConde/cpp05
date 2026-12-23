@@ -12,6 +12,9 @@ class Bureaucrat {
         Bureaucrat &operator=(const Bureaucrat &other);
         ~Bureaucrat();
 
+        void setName(const std::string &name);
+        const std::string &getName();
+
     private:
         std::string _name;
         int         _grade;

@@ -19,3 +19,11 @@ Bureaucrat &Bureaucrat::operator=(const Bureaucrat &other) {
 }
 
 Bureaucrat::~Bureaucrat() {}
+
+void Bureaucrat::setName(const std::string &name) {
+    _name = name;
+};
+
+const std::string &Bureaucrat::getName() {
+    return (_name);
+};
