@@ -8,16 +8,16 @@
 class Bureaucrat {
     public:
         Bureaucrat();
-        Bureaucrat(std::string &name, int &grade);
+        Bureaucrat(const std::string &name, int grade);
         Bureaucrat(const Bureaucrat &other);
         Bureaucrat &operator=(const Bureaucrat &other);
         ~Bureaucrat();
 
         void setName(const std::string &name);
-        const std::string &getName();
+        const std::string &getName() const;
 
         void setGrade(const int &grade);
-        const int &getGrade();
+        int getGrade() const;
 
         void incrementGrade();
         void decrementGrade();
@@ -38,6 +38,3 @@ class Bureaucrat {
 };
 
 #endif
-
-// Bureaucrat::GradeTooHighException
-// Bureaucrat::GradeTooLowException

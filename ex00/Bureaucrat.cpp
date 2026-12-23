@@ -2,7 +2,7 @@
 
 Bureaucrat::Bureaucrat() : _name(""), _grade(150) {}
 
-Bureaucrat::Bureaucrat(std::string &name, int &grade) : _name(name) {
+Bureaucrat::Bureaucrat(const std::string &name, int grade) : _name(name) {
     setGrade(grade);
 }
 
@@ -23,7 +23,7 @@ void Bureaucrat::setName(const std::string &name) {
     _name = name;
 };
 
-const std::string &Bureaucrat::getName() {
+const std::string &Bureaucrat::getName() const {
     return (_name);
 };
 
@@ -37,7 +37,7 @@ void Bureaucrat::setGrade(const int &grade) {
     _grade = grade;
 };
 
-const int &Bureaucrat::getGrade() {
+int Bureaucrat::getGrade() const {
     return (_grade);
 };
 
