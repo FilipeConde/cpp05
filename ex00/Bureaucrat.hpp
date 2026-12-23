@@ -15,6 +15,9 @@ class Bureaucrat {
         void setName(const std::string &name);
         const std::string &getName();
 
+        void setGrade(const int &grade);
+        const int &getGrade();
+
     private:
         std::string _name;
         int         _grade;

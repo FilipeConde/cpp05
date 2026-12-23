@@ -27,3 +27,11 @@ void Bureaucrat::setName(const std::string &name) {
 const std::string &Bureaucrat::getName() {
     return (_name);
 };
+
+void Bureaucrat::setGrade(const int &grade) {
+    _grade = grade;
+};
+
+const int &Bureaucrat::getGrade() {
+    return (_grade);
+};
