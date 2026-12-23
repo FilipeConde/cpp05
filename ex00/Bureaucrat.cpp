@@ -1,6 +1,6 @@
 #include "Bureaucrat.hpp"
 
-Bureaucrat::Bureaucrat() {}
+Bureaucrat::Bureaucrat() : _name(""), _grade(150) {}
 
 Bureaucrat::Bureaucrat(std::string &name, int &grade) {
     _name = name;
