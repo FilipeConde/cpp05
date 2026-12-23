@@ -3,6 +3,7 @@
 
 #include <string>
 #include <iostream>
+#include <exception>
 
 class Bureaucrat {
     public:
@@ -21,9 +22,22 @@ class Bureaucrat {
         void incrementGrade();
         void decrementGrade();
 
+        class GradeTooHighException : public std::exception {
+            public:
+                virtual const char *what() const throw();
+        };
+
+        class GradeTooLowException : public std::exception {
+            public:
+                virtual const char *what() const throw();
+        };
+
     private:
         std::string _name;
         int         _grade;
 };
 
 #endif
+
+// Bureaucrat::GradeTooHighException
+// Bureaucrat::GradeTooLowException
