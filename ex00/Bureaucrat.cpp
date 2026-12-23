@@ -35,3 +35,11 @@ void Bureaucrat::setGrade(const int &grade) {
 const int &Bureaucrat::getGrade() {
     return (_grade);
 };
+
+void Bureaucrat::incrementGrade() {
+    _grade--;
+};
+
+void Bureaucrat::decrementGrade() {
+    _grade++;
+};

@@ -18,6 +18,9 @@ class Bureaucrat {
         void setGrade(const int &grade);
         const int &getGrade();
 
+        void incrementGrade();
+        void decrementGrade();
+
     private:
         std::string _name;
         int         _grade;
