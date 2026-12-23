@@ -2,9 +2,8 @@
 
 Bureaucrat::Bureaucrat() : _name(""), _grade(150) {}
 
-Bureaucrat::Bureaucrat(std::string &name, int &grade) {
-    _name = name;
-    _grade = grade;
+Bureaucrat::Bureaucrat(std::string &name, int &grade) : _name(name) {
+    setGrade(grade);
 }
 
 Bureaucrat::Bureaucrat(const Bureaucrat &other) 
@@ -29,6 +28,12 @@ const std::string &Bureaucrat::getName() {
 };
 
 void Bureaucrat::setGrade(const int &grade) {
+    if(grade < 1){
+        throw GradeTooHighException();
+    }
+    if(grade > 150){
+        throw GradeTooLowException();
+    }
     _grade = grade;
 };
 
@@ -37,10 +42,16 @@ const int &Bureaucrat::getGrade() {
 };
 
 void Bureaucrat::incrementGrade() {
+    if(_grade - 1 < 1){
+        throw GradeTooHighException();
+    }
     _grade--;
 };
 
 void Bureaucrat::decrementGrade() {
+    if(_grade + 1 > 150){
+        throw GradeTooLowException();
+    }
     _grade++;
 };
 
