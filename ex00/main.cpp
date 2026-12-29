@@ -2,12 +2,6 @@
 #include <iostream>
 
 int main(){
-
-  // [x] increment
-  // [x] decrement
-  // [x] getter and setter
-  // [x] throw error
-  // [ ] insertion operator override (<<)
   
   try{
     Bureaucrat b;
@@ -32,8 +26,10 @@ int main(){
               << std::endl;
 
     std::cout << b << std::endl;
-
+    
     b.setGrade(0);
+
+    std::cout << b << std::endl;
   } catch (const std::exception &e){
     std::cout << e.what() << std::endl;
   }
